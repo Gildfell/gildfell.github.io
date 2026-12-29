@@ -1,0 +1,35 @@
+{
+ "id": "/",
+ "name": "Gildfell",
+ "short_name": "Gildfell",
+ "description": "An original fantasy adventure. It runs right here in the browser.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#12151a",
+ "theme_color": "#12151a",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "/home-zZVy0Ylq/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/home-zZVy0Ylq/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/home-zZVy0Ylq/whole-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
